@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NEXUS // Next-Gen Gaming Hub</title>
+<meta name="description" content="Esports, indie discoveries, and gaming culture for players who care about the craft." />
+<meta property="og:title" content="NEXUS // Next-Gen Gaming Hub" />
+<meta property="og:description" content="Esports, indie discoveries, and gaming culture." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Nav -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h4M8 10v4"/><circle cx="15" cy="12" r="1"/><circle cx="17" cy="14" r="1"/><path d="M2 12c0-3 2-5 5-5h10c3 0 5 2 5 5v2c0 3-2 5-5 5-2 0-3-1-4-2h-2c-1 1-2 2-4 2-3 0-5-2-5-5v-2z"/></svg>
+        </span>
+        NEXUS<span class="dot">.</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#games">Games</a>
+        <a href="#esports">Esports</a>
+        <a href="#news">News</a>
+        <a href="#community">Community</a>
+      </nav>
+      <button class="btn btn-primary">Join Free</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="bg-grid"></div>
+    <div class="bg-radial"></div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <div class="pill"><span class="dotpulse"></span>Season 04 · Now Live</div>
+        <h1 class="display">Play <span class="text-primary glow">harder.</span><br />Watch <em class="text-accent">smarter.</em></h1>
+        <p class="lead">The home for competitive players, indie obsessives and esports diehards. Reviews, live brackets, and the patch notes you actually want to read.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary">Start Exploring <span class="arrow">↗</span></button>
+          <button class="btn btn-ghost">▶ Watch Trailer</button>
+        </div>
+        <div class="stats">
+          <div><div class="stat-val">12M+</div><div class="stat-lab">Active Players</div></div>
+          <div><div class="stat-val">480</div><div class="stat-lab">Reviewed Titles</div></div>
+          <div><div class="stat-val">92</div><div class="stat-lab">Tournaments Tracked</div></div>
+          <div><div class="stat-val">24/7</div><div class="stat-lab">Live Coverage</div></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-glow"></div>
+        <div class="hero-frame float">
+          <img src="assets/hero.jpg" alt="Cyberpunk gamer immersed in a neon-lit setup" width="1920" height="1080" />
+          <div class="hero-fade"></div>
+          <div class="hero-meta">
+            <div>
+              <div class="kicker">Featured Stream</div>
+              <div class="display sm">VOID_RUN · Solo Ranked</div>
+            </div>
+            <div class="live-badge"><span></span>Live · 42K</div>
+          </div>
+          <div class="scanline"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured games -->
+  <section id="games" class="container section">
+    <div class="section-head">
+      <div>
+        <div class="kicker">// Featured Drops</div>
+        <h2 class="display">What we're playing now</h2>
+      </div>
+      <a href="#" class="link-quiet">View all titles ↗</a>
+    </div>
+    <div class="bento" id="bento"></div>
+  </section>
+
+  <!-- Esports band -->
+  <section id="esports" class="band">
+    <div class="bg-grid"></div>
+    <div class="container feature-grid">
+      <div class="feature">
+        <div class="feature-icon"><img src="./assets/cup_logo.png" alt=""></div>
+        <h3 class="display">Live Brackets</h3>
+        <p>Track every match across 12 majors. Real-time scores, no refresh.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon"><img src="./assets/energy_icon.png" alt=""></div>
+        <h3 class="display">Pro Stats</h3>
+        <p>Per-player KDA, weapon meta, and patch impact across the top 200.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon"><img src="./assets/squad_icon.png" alt=""></div>
+        <h3 class="display">Squad Up</h3>
+        <p>Find players in your rank, region and game with a sub-50ms matchmaker.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="container section">
+    <div class="section-head">
+      <div>
+        <div class="kicker"><p>Latest Wire</p>  </div>
+        <h2 class="display">News from the front line</h2>
+      </div>
+    </div>
+    <div class="news" id="news-list"></div>
+  </section>
+
+  <!-- CTA -->
+  <section id="community" class="cta-wrap">
+    <div class="container cta-card">
+      <div class="bg-grid"></div>
+      <div class="cta-inner">
+        <div>
+          <h2 class="display xl">Join the <span class="text-primary glow">NEXUS</span> — built by players, for players.</h2>
+          <p class="lead">Weekly drop of the best reviews, deep-dives and tournament recaps in your inbox. No spam, no fluff.</p>
+        </div>
+        <form class="subscribe" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed ✓';">
+          <input type="email" required placeholder="player@nexus.gg" />
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="logo small">
+        <span class="logo-mark"></span>NEXUS<span class="dot">.</span>
+      </div>
+      <div class="muted small">© 2026 Nexus Gaming · Press start to continue</div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
